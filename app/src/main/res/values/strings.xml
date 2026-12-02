@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">המשימות שלי</string>
+    <string name="hint_task_title">שם המשימה</string>
+    <string name="btn_add">הוספה</string>
+
+    <string name="edit_title">עריכת משימה</string>
+    <string name="edit_subtitle">כל שינוי נשמר בענן אחרי לחיצה על שמירה</string>
+    <string name="hint_description">תיאור</string>
+    <string name="hint_category">קטגוריה</string>
+    <string name="btn_pick_date">תאריך יעד</string>
+    <string name="cb_done">בוצע</string>
+    <string name="btn_save">שמירה</string>
+    <string name="btn_delete">מחיקה</string>
+    <!--  Lesson 4: labels above the fields  -->
+    <string name="label_title">שם המשימה</string>
+    <string name="label_description">תיאור</string>
+    <string name="label_category">קטגוריה</string>
+    <string name="label_due_date">תאריך יעד</string>
+    <string name="no_due_date">בלי תאריך יעד</string>
+    <string name="edit_hint_footer">מחיקה היא לצמיתות – המסמך נמחק מ-Firestore</string>
+    <string name="hint_email">הכניסו אימייל</string>
+    <string name="hint_password">הכניסו סיסמה</string>
+    <string name="login_subtitle">התחברו כדי לראות את המשימות שלכם</string>
+    <string name="label_email">אימייל</string>
+    <string name="label_password">סיסמה</string>
+    <string name="hint_password_length">לפחות 6 תווים</string>
+    <string name="btn_login">התחברות</string>
+    <string name="btn_register">הרשמה</string>
+    <string name="login_footer">הסיסמה נשמרת אצל Firebase, לא אצלנו</string>
+    <string name="register_title">חשבון חדש</string>
+    <string name="hint_password_new">סיסמה – 6 תווים לפחות</string>
+    <string name="hint_password2">שוב אותה סיסמה</string>
+    <string name="btn_create">יצירת חשבון</string>
+</resources>
