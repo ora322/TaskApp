@@ -26,6 +26,7 @@ public class LoginActivity extends AppCompatActivity
 
     private AuthRepository authRepository;
     private EditText etEmail, etPassword;
+    Button btnLogin;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -36,7 +37,7 @@ public class LoginActivity extends AppCompatActivity
 
         etEmail = findViewById(R.id.etEmail);
         etPassword = findViewById(R.id.etPassword);
-        Button btnLogin = findViewById(R.id.btnLogin);
+        btnLogin = findViewById(R.id.btnLogin);
         Button btnRegister = findViewById(R.id.btnRegister);
         TextView tvForgot = findViewById(R.id.tvForgot);
 
@@ -49,6 +50,7 @@ public class LoginActivity extends AppCompatActivity
         btnLogin.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                btnLogin.setEnabled(false);
                 login();
             }
         });
@@ -104,12 +106,16 @@ public class LoginActivity extends AppCompatActivity
 
     @Override
     public void onSuccess() {
+        btnLogin.setEnabled(true);
+        btnLogin.setAlpha(1f);
         openMainScreen();
     }
 
     @Override
     public void onError(String message) {
         // wrong password, no such user, email already in use, no internet...
+        btnLogin.setEnabled(false);
+
         Toast.makeText(this, "לא הצלחנו: " + message, Toast.LENGTH_LONG).show();
     }
 
